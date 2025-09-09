@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verificação de Maioridade</title>
+</head>
+<body>
+     <h2>Atividade 3: Verificação de Maioridade</h2>
+  <input type="number" id="idadeUsuario" placeholder="Digite sua idade" />
+  <button onclick="verificarMaioridade()">Verificar</button>
+
+  <p id="resultadoMaioridade"></p>
+
+  <script>
+    function verificarMaioridade() {
+      const idade = parseInt(document.getElementById('idadeUsuario').value);
+      let mensagem = '';
+
+      if (isNaN(idade)) {
+        mensagem = 'Por favor, insira uma idade válida.';
+      } else if (idade >= 18) {
+        mensagem = 'Você é maior de idade.';
+      } else {
+        mensagem = 'Você é menor de idade.';
+      }
+
+      document.getElementById('resultadoMaioridade').textContent = mensagem;
+    }
+  </script>
+</body>
+</html>

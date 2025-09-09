@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="p-Br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contador de cliques</title>
+</head>
+<body>
+   <h2>Atividade 2: Contador de Cliques</h2>
+  <button onclick="contarCliques()">Clique aqui</button>
+  <p>Você clicou <span id="contador">0</span> vezes.</p>
+
+  <script>
+    let contador = 0;
+    function contarCliques() {
+      contador++;
+      document.getElementById('contador').textContent = contador;
+    }
+  </script> 
+</body>
+</html>

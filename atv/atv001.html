@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saudação</title>
+</head>
+<body>
+  <h2>Atividade 1: Saudação</h2>
+  <input type="text" id="nomeUsuario" placeholder="Digite seu nome" />
+  <button onclick="saudar()">Enviar</button>
+
+  <p id="mensagemSaudacao"></p>
+
+  <script>
+    function saudar() {
+      const nome = document.getElementById('nomeUsuario').value;
+      const mensagem = `Olá, ${nome}! Seja bem-vindo(a) ao nosso site.`;
+      document.getElementById('mensagemSaudacao').textContent = mensagem;
+    }
+  </script>
+</body>
+</html>
